@@ -1,0 +1,414 @@
+{
+ "360-overview": {
+  "v": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     ".items-end > div:nth-child(1) > .mt-1:nth-child(3)",
+     ".grid-cols-2 > .items-start.min-w-0.gap-3:nth-child(1) > span[aria-hidden=\"true\"] > svg[width=\"44\"][height=\"44\"][viewBox=\"0 0 44 44\"] > text[x=\"22\"][y=\"26\"][font-size=\"11\"]"
+    ],
+    "msg": "Element's background color could not be determined because it partially overlaps other elements"
+   }
+  ]
+ },
+ "360-explorer": {
+  "v": [],
+  "passes": 48,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "360-learn": {
+  "v": [],
+  "passes": 44,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "360-recall": {
+  "v": [],
+  "passes": 37,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "360-practice": {
+  "v": [],
+  "passes": 41,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "360-academic": {
+  "v": [],
+  "passes": 45,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     "text"
+    ],
+    "msg": "Element's background color could not be determined because it is overlapped by another element"
+   }
+  ]
+ },
+ "360-chronos-overview": {
+  "v": [],
+  "passes": 42,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "360-chronos-timer": {
+  "v": [],
+  "passes": 45,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "360-chronos-stopwatch": {
+  "v": [],
+  "passes": 44,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "360-chronos-focus": {
+  "v": [],
+  "passes": 44,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "360-chronos-interlude": {
+  "v": [],
+  "passes": 43,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "360-chronos-rhythm": {
+  "v": [],
+  "passes": 43,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "360-chronos-history": {
+  "v": [],
+  "passes": 49,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     "figure[aria-labelledby=\"h-daily-t\"] > .mt-2 > div > .recharts-responsive-container > div > .recharts-wrapper[width=\"296\"][height=\"200\"] > .recharts-legend-wrapper > .recharts-default-legend > .legend-item-0.recharts-legend-item > .recharts-legend-item-text",
+     "figure[aria-labelledby=\"h-daily-t\"] > .mt-2 > div > .recharts-responsive-container > div > .recharts-wrapper[width=\"296\"][height=\"200\"] > .recharts-legend-wrapper > .recharts-default-legend > .legend-item-1.recharts-legend-item > .recharts-legend-item-text"
+    ],
+    "msg": "Element's background color could not be determined because element contains an image node"
+   }
+  ]
+ },
+ "1440-overview": {
+  "v": [],
+  "passes": 48,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     ".grid-cols-2 > .items-start.min-w-0.gap-3:nth-child(1) > span[aria-hidden=\"true\"] > svg[width=\"44\"][height=\"44\"][viewBox=\"0 0 44 44\"] > text[x=\"22\"][y=\"26\"][font-size=\"11\"]",
+     "svg[aria-label=\"Fact retention: 67 percent\"] > text[x=\"22\"][y=\"26\"][font-size=\"11\"]"
+    ],
+    "msg": "Element's background color could not be determined because it is overlapped by another element"
+   }
+  ]
+ },
+ "1440-explorer": {
+  "v": [],
+  "passes": 49,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "1440-learn": {
+  "v": [],
+  "passes": 48,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "1440-recall": {
+  "v": [],
+  "passes": 43,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "1440-practice": {
+  "v": [],
+  "passes": 45,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "1440-academic": {
+  "v": [],
+  "passes": 47,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     "text"
+    ],
+    "msg": "Element's background color could not be determined because it is overlapped by another element"
+   }
+  ]
+ },
+ "1440-chronos-overview": {
+  "v": [],
+  "passes": 45,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     "figure[aria-labelledby=\"o-daily-t\"] > .mt-2 > div > .recharts-responsive-container > div > .recharts-wrapper[width=\"400\"][height=\"200\"] > .recharts-legend-wrapper > .recharts-default-legend > .legend-item-0.recharts-legend-item > .recharts-legend-item-text",
+     "figure[aria-labelledby=\"o-daily-t\"] > .mt-2 > div > .recharts-responsive-container > div > .recharts-wrapper[width=\"400\"][height=\"200\"] > .recharts-legend-wrapper > .recharts-default-legend > .legend-item-1.recharts-legend-item > .recharts-legend-item-text"
+    ],
+    "msg": "Element's background color could not be determined because element contains an image node"
+   }
+  ]
+ },
+ "1440-chronos-timer": {
+  "v": [],
+  "passes": 46,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "1440-chronos-stopwatch": {
+  "v": [],
+  "passes": 46,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "1440-chronos-focus": {
+  "v": [],
+  "passes": 46,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "1440-chronos-interlude": {
+  "v": [],
+  "passes": 45,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "1440-chronos-rhythm": {
+  "v": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     "tspan[x=\"67\"][dy=\"0.71em\"]",
+     "tspan[x=\"117\"][dy=\"0.71em\"]"
+    ],
+    "msg": "Element's background color could not be determined because element contains an image node"
+   }
+  ]
+ },
+ "1440-chronos-history": {
+  "v": [],
+  "passes": 52,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     "figure[aria-labelledby=\"h-daily-t\"] > .mt-2 > div > .recharts-responsive-container > div > .recharts-wrapper[width=\"400\"][height=\"200\"] > .recharts-legend-wrapper > .recharts-default-legend > .legend-item-0.recharts-legend-item > .recharts-legend-item-text",
+     "figure[aria-labelledby=\"h-daily-t\"] > .mt-2 > div > .recharts-responsive-container > div > .recharts-wrapper[width=\"400\"][height=\"200\"] > .recharts-legend-wrapper > .recharts-default-legend > .legend-item-1.recharts-legend-item > .recharts-legend-item-text"
+    ],
+    "msg": "Element's background color could not be determined because element contains an image node"
+   }
+  ]
+ },
+ "1440-timer-running": {
+  "v": [],
+  "passes": 46,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     ".text-3xl.tabular-nums[role=\"timer\"]",
+     ".text-center.relative > p"
+    ],
+    "msg": "Element's background color could not be determined because element contains an image node"
+   }
+  ]
+ },
+ "1440-mini-expanded": {
+  "v": [],
+  "passes": 48,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     "text"
+    ],
+    "msg": "Element's background color could not be determined because it is overlapped by another element"
+   }
+  ]
+ },
+ "1440-focus-setup": {
+  "v": [],
+  "passes": 46,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "1440-focus-session": {
+  "v": [],
+  "passes": 37,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     ".text-5xl",
+     ".text-center.relative > .mt-1"
+    ],
+    "msg": "Element's background color could not be determined because element contains an image node"
+   }
+  ]
+ },
+ "1440-focus-summary": {
+  "v": [],
+  "passes": 47,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "1440-interlude-idle": {
+  "v": [],
+  "passes": 32,
+  "incomplete": [],
+  "incTargets": []
+ },
+ "1440-interlude-running": {
+  "v": [],
+  "passes": 36,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     ".mt-4.uppercase.tracking-\\[0\\.16em\\]",
+     ".font-display"
+    ],
+    "msg": "Element's background color could not be determined because it's partially obscured by another element"
+   }
+  ]
+ },
+ "1440-quiet-overview": {
+  "v": [],
+  "passes": 48,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     ".grid-cols-2 > .items-start.min-w-0.gap-3:nth-child(1) > span[aria-hidden=\"true\"] > svg[width=\"44\"][height=\"44\"][viewBox=\"0 0 44 44\"] > text[x=\"22\"][y=\"26\"][font-size=\"11\"]",
+     "svg[aria-label=\"Fact retention: 67 percent\"] > text[x=\"22\"][y=\"26\"][font-size=\"11\"]"
+    ],
+    "msg": "Element's background color could not be determined because it is overlapped by another element"
+   }
+  ]
+ },
+ "1440-rhythm-selected": {
+  "v": [],
+  "passes": 44,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     "tspan[x=\"67\"][dy=\"0.71em\"]",
+     "tspan[x=\"117\"][dy=\"0.71em\"]"
+    ],
+    "msg": "Element's background color could not be determined because element contains an image node"
+   }
+  ]
+ },
+ "1440-history-inspector": {
+  "v": [],
+  "passes": 52,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     ".recharts-wrapper[width=\"820\"][height=\"200\"] > .recharts-legend-wrapper > .recharts-default-legend > .legend-item-0.recharts-legend-item > .recharts-legend-item-text",
+     ".recharts-wrapper[width=\"820\"][height=\"200\"] > .recharts-legend-wrapper > .recharts-default-legend > .legend-item-1.recharts-legend-item > .recharts-legend-item-text"
+    ],
+    "msg": "Element's background color could not be determined because element contains an image node"
+   }
+  ]
+ },
+ "360-mini-open": {
+  "v": [],
+  "passes": 45,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     ".text-center.relative > .text-3xl.tabular-nums[role=\"timer\"]",
+     ".text-center.relative > p"
+    ],
+    "msg": "Element's background color could not be determined because element contains an image node"
+   }
+  ]
+ },
+ "360-nav-drawer": {
+  "v": [],
+  "passes": 46,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "incTargets": [
+   {
+    "id": "color-contrast",
+    "t": [
+     ".text-3xl.tabular-nums[role=\"timer\"]",
+     ".text-center.relative > p"
+    ],
+    "msg": "Element's background color could not be determined because element contains an image node"
+   }
+  ]
+ }
+}

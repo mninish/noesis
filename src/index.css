@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #141310;
+  --color-surface: #201e1a;
+  --color-line: #39352e;      /* decorative hairlines only */
+  --color-edge: #8a8274;      /* control boundaries (>= 3:1) */
+  --color-accent: #c5af89;
+  --color-ink: #f0ebe2;
+  --color-muted: #a9a093;
+  --color-facts: #8cb5dc;
+  --color-concepts: #b9a1d9;
+  --color-practice: #8fbaa6;
+  --color-academic: #d6a66d;
+  --color-danger: #e59a8b;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Geist Variable", system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, monospace;
+}
+
+html { background: var(--color-canvas); color-scheme: dark; }
+body { margin: 0; font-family: var(--font-sans); color: var(--color-ink); background: var(--color-canvas); -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+::selection { background: var(--color-accent); color: var(--color-canvas); }
+@layer components {
+.ws { padding: var(--pad); font-size: var(--fs); line-height: 1.5; transition: padding 250ms cubic-bezier(0.22, 1, 0.36, 1), font-size 250ms cubic-bezier(0.22, 1, 0.36, 1); }
+.ws-gap { gap: var(--gap); }
+.ws-row { padding-block: var(--row); }
+.ws-title { font-family: var(--font-display); font-weight: 500; letter-spacing: -0.01em; line-height: 1.05; }
+.eyebrow { font-size: 0.6875rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-muted); }
+.display { font-family: var(--font-display); font-weight: 500; letter-spacing: -0.01em; line-height: 0.98; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--color-accent); color: var(--color-canvas); padding: 8px 14px; z-index: 100; }
+.skip:focus { left: 8px; }
+}
+/* Density modes. Applied by data-density on the workspace; tokens change padding, gaps, row height and base text size. */
+[data-density="compact"] { --pad: 1rem 1.25rem; --gap: 0.75rem; --row: 0.3rem; --fs: 0.8125rem; }
+[data-density="comfortable"] { --pad: 1.5rem 2rem; --gap: 1.25rem; --row: 0.6rem; --fs: 0.9375rem; }
+[data-density="immersive"] { --pad: 2.25rem 2.5rem; --gap: 2rem; --row: 0.9rem; --fs: 1.0625rem; }
+/* User or OS reduced-motion preference: remove nonessential motion, keep instant state feedback. */
+[data-reduced="true"] *, [data-reduced="true"] *::before { transition-duration: 0.01ms !important; animation: none !important; scroll-behavior: auto !important; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+/* The Interlude: gentle steam on the cup glyph. Disabled under reduced motion. */
+@keyframes steam { 0%, 100% { opacity: 0.15; transform: translateY(0); } 50% { opacity: 0.65; transform: translateY(-5px); } }
+.steam { animation: steam 5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .steam { animation: none; } }

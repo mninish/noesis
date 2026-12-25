@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+.vite/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing artifacts
+coverage/
+playwright-report/
+test-results/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local editor configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local database and personal backups
+*.sqlite
+*.sqlite3
+*.db
+backups/
+local-data/
+
+# Official curriculum PDFs stay local until
+# redistribution permission is established (decision C11)
+data/sources/

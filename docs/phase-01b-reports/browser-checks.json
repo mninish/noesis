@@ -1,0 +1,219 @@
+{
+ "layout": {
+  "360-onboarding": {
+   "pageScroll": 496,
+   "overflowX": 0,
+   "scrollingRegions": [],
+   "toolbarTop": 0
+  },
+  "360-overview": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-explorer": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-learn": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-recall": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [],
+   "toolbarTop": 0
+  },
+  "360-practice": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-academic": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "768-onboarding": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [],
+   "toolbarTop": 0
+  },
+  "768-overview": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "768-explorer": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "768-learn": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "768-recall": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [],
+   "toolbarTop": 0
+  },
+  "768-practice": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "768-academic": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [],
+   "toolbarTop": 0
+  },
+  "1024-onboarding": {
+   "pageScroll": 146,
+   "overflowX": 0,
+   "scrollingRegions": [],
+   "toolbarTop": 0
+  },
+  "1024-overview": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-explorer": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-learn": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-recall": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [],
+   "toolbarTop": 0
+  },
+  "1024-practice": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-academic": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [],
+   "toolbarTop": 0
+  },
+  "1440-onboarding": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [],
+   "toolbarTop": 0
+  },
+  "1440-overview": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1440-explorer": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [],
+   "toolbarTop": 0
+  },
+  "1440-learn": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1440-recall": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [],
+   "toolbarTop": 0
+  },
+  "1440-practice": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1440-academic": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "scrollingRegions": [],
+   "toolbarTop": 0
+  }
+ },
+ "checks": {
+  "toolbar_stays_while_workspace_scrolls": true,
+  "scroll_restored_on_return_(set 120)": 120,
+  "focus_exit_restores_sidebar": true,
+  "typing_g_f_i_b_in_field_not_hijacked": true,
+  "drawer_returns_focus_to_trigger": "Open navigation",
+  "drawer_focus_trap_holds": true,
+  "first_tab_stop": "Skip to workspace",
+  "skip_link_moves_focus_to_workspace": "main",
+  "g_a": "#/academic",
+  "focus_outline": "solid 2px",
+  "reduced_motion_os_flag": "true",
+  "reduced_motion_transition_css": "1e-05s"
+ },
+ "consoleErrors": []
+}

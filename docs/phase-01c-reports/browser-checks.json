@@ -1,0 +1,427 @@
+{
+ "layout": {
+  "360-overview": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-explorer": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-learn": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-recall": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "360-practice": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-academic": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-chronos-overview": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main",
+    "div",
+    "div",
+    "div"
+   ],
+   "toolbarTop": 0
+  },
+  "360-chronos-timer": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-chronos-stopwatch": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-chronos-focus": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-chronos-interlude": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "360-chronos-rhythm": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main",
+    "div"
+   ],
+   "toolbarTop": 0
+  },
+  "360-chronos-history": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main",
+    "div"
+   ],
+   "toolbarTop": 0
+  },
+  "768-overview": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "768-explorer": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "768-learn": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "768-recall": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "768-practice": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "768-academic": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "768-chronos-overview": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main",
+    "div",
+    "div",
+    "div"
+   ],
+   "toolbarTop": 0
+  },
+  "768-chronos-timer": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "768-chronos-stopwatch": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "768-chronos-focus": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "768-chronos-interlude": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "768-chronos-rhythm": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main",
+    "div"
+   ],
+   "toolbarTop": 0
+  },
+  "768-chronos-history": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main",
+    "div"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-overview": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-explorer": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-learn": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-recall": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "1024-practice": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-academic": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "1024-chronos-overview": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main",
+    "div",
+    "div",
+    "div"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-chronos-timer": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-chronos-stopwatch": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "1024-chronos-focus": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-chronos-interlude": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-chronos-rhythm": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main",
+    "div"
+   ],
+   "toolbarTop": 0
+  },
+  "1024-chronos-history": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main",
+    "div"
+   ],
+   "toolbarTop": 0
+  },
+  "1440-overview": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1440-explorer": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "1440-learn": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1440-recall": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "1440-practice": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main"
+   ],
+   "toolbarTop": 0
+  },
+  "1440-academic": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "1440-chronos-overview": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main",
+    "div",
+    "div",
+    "div"
+   ],
+   "toolbarTop": 0
+  },
+  "1440-chronos-timer": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "1440-chronos-stopwatch": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "1440-chronos-focus": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "1440-chronos-interlude": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [],
+   "toolbarTop": 0
+  },
+  "1440-chronos-rhythm": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main",
+    "div"
+   ],
+   "toolbarTop": 0
+  },
+  "1440-chronos-history": {
+   "pageScroll": 0,
+   "overflowX": 0,
+   "regions": [
+    "main",
+    "div"
+   ],
+   "toolbarTop": 0
+  }
+ },
+ "checks": {
+  "timer_real_seconds_elapsed_in_3s": 3,
+  "mini_timer_visible_and_counting_on_other_workspace": [
+   2,
+   1
+  ],
+  "pause_freezes_display": true,
+  "resume_continues": 2,
+  "timer_completes_in_real_time": 1,
+  "focus_mode_on": true,
+  "session_survives_leaving_focus_mode": true,
+  "workspace_inert_behind_interlude": true,
+  "interlude_focus_trap_holds": true,
+  "interlude_closed_with_escape": true,
+  "app_not_inert_after_return": true,
+  "heatmap_arrows_select_day": true,
+  "reduced_motion_flag_from_os": "true",
+  "reduced_motion_ring_transition": "1e-05s",
+  "reduced_motion_steam_animation": "none"
+ },
+ "consoleErrors": []
+}
